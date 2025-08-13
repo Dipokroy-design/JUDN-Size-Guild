@@ -1,4 +1,4 @@
-// Interactive Shirt Diagram for Thrift Shirt Size Guide Tool
+// Interactive Shirt Diagram for JUDN Shirt Size Guide Tool
 
 class ShirtDiagram {
   constructor(containerId) {

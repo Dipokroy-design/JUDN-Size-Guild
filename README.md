@@ -1,4 +1,4 @@
-# Thrift Shirt Size Guide Tool
+# JUDN Shirt Size Guide Tool
 
 A fully functional, interactive web application that helps users find their perfect shirt size by inputting their measurements. Built with vanilla JavaScript, Tailwind CSS, and SVG graphics - no backend dependencies required.
 
@@ -29,7 +29,7 @@ The tool is designed to run entirely on GitHub Pages without any backend depende
 ## 📁 Project Structure
 
 ```
-thrift-size-tool/
+judn-size-tool/
 ├── index.html          # Main HTML file
 ├── css/
 │   └── style.css      # Custom CSS styles and animations
@@ -65,21 +65,23 @@ thrift-size-tool/
 ### For Development
 
 1. Clone the repository:
+
    ```bash
-   git clone https://github.com/Dipokroy-design/thrift-size-tool.git
-   cd thrift-size-tool
+   git clone https://github.com/Dipokroy-design/judn-size-tool.git
+   cd judn-size-tool
    ```
 
 2. Open in your preferred code editor
 
 3. Use a local server for development (optional):
+
    ```bash
    # Using Python
    python -m http.server 8000
-   
+
    # Using Node.js
    npx serve .
-   
+
    # Using PHP
    php -S localhost:8000
    ```
@@ -87,21 +89,25 @@ thrift-size-tool/
 ## 📊 How It Works
 
 ### 1. Measurement Input
+
 - Users enter their chest width, shirt length, and sleeve length
 - Support for both inches and centimeters
 - Real-time unit conversion
 
 ### 2. Size Calculation
+
 - Algorithm compares user measurements to standard size chart
 - Finds the closest match using weighted difference calculation
 - Considers all three measurements for accurate sizing
 
 ### 3. Results Display
+
 - Shows recommended size with visual badge
 - Displays measurement comparison
 - Highlights close matches vs. standard sizes
 
 ### 4. Interactive Diagram
+
 - SVG shirt diagram with measurement markers
 - Hover effects show measurement guidelines
 - Form focus highlights corresponding diagram areas
@@ -110,21 +116,23 @@ thrift-size-tool/
 
 The tool includes a comprehensive size chart covering:
 
-| Size | Chest (") | Length (") | Sleeve (") | Fit Type |
-|------|-----------|------------|------------|----------|
-| XS   | 34        | 26         | 23         | Slim     |
-| S    | 36        | 27         | 24         | Slim     |
-| M    | 38        | 28         | 25         | Regular  |
-| L    | 40        | 29         | 26         | Regular  |
-| XL   | 42        | 30         | 27         | Relaxed  |
-| XXL  | 44        | 31         | 28         | Relaxed  |
-| 3XL  | 46        | 32         | 29         | Oversized|
-| 4XL  | 48        | 33         | 30         | Oversized|
+| Size | Chest (") | Length (") | Sleeve (") | Fit Type  |
+| ---- | --------- | ---------- | ---------- | --------- |
+| XS   | 34        | 26         | 23         | Slim      |
+| S    | 36        | 27         | 24         | Slim      |
+| M    | 38        | 28         | 25         | Regular   |
+| L    | 40        | 29         | 26         | Regular   |
+| XL   | 42        | 30         | 27         | Relaxed   |
+| XXL  | 44        | 31         | 28         | Relaxed   |
+| 3XL  | 46        | 32         | 29         | Oversized |
+| 4XL  | 48        | 33         | 30         | Oversized |
 
 ## 🎨 Customization
 
 ### Colors
+
 The design uses a consistent color palette defined in the Tailwind config:
+
 - **Primary**: Dark gray (#1f2937)
 - **Accent**: Tan (#D2B48C)
 - **Success**: Green (#2ECC71)
@@ -132,6 +140,7 @@ The design uses a consistent color palette defined in the Tailwind config:
 - **Danger**: Red (#E74C3C)
 
 ### Styling
+
 - Modify `css/style.css` for custom animations and effects
 - Update Tailwind config in `index.html` for color changes
 - Adjust SVG paths in `js/diagram.js` for diagram modifications
@@ -148,17 +157,20 @@ The design uses a consistent color palette defined in the Tailwind config:
 ## 🧪 Testing
 
 ### Browser Compatibility
+
 - ✅ Chrome (latest)
 - ✅ Firefox (latest)
 - ✅ Safari (latest)
 - ✅ Edge (latest)
 
 ### Device Testing
+
 - ✅ Desktop (1920x1080, 1366x768)
 - ✅ Tablet (768x1024)
 - ✅ Mobile (375x667, 414x896)
 
 ### Functionality Testing
+
 - ✅ Form validation
 - ✅ Size calculation accuracy
 - ✅ Unit conversion
@@ -175,6 +187,7 @@ This project is open source and available under the [MIT License](LICENSE).
 Contributions are welcome! Please feel free to submit a Pull Request.
 
 ### Development Guidelines
+
 1. Follow the existing code style
 2. Add comments for complex logic
 3. Test across different devices and browsers
@@ -183,6 +196,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📞 Support
 
 If you have any questions or need help:
+
 - Open an issue on GitHub
 - Check the console for helpful tips
 - Review the browser's developer tools for debugging
@@ -192,10 +206,10 @@ If you have any questions or need help:
 - Built with [Tailwind CSS](https://tailwindcss.com/) for styling
 - Icons provided by [Lucide](https://lucide.dev/)
 - SVG graphics created with custom paths
-- Inspired by the need for accurate thrift shopping sizing
+- Inspired by the need for accurate fashion sizing
 
 ---
 
-**Happy Thrift Shopping! 🛍️**
+**Happy Fashion Shopping! 🛍️**
 
 Find your perfect fit with precision measurements and expert recommendations.

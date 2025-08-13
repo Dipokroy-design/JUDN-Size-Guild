@@ -1,4 +1,4 @@
-// Standard Size Chart Data for Thrift Shirt Size Guide Tool
+// Standard Size Chart Data for JUDN Shirt Size Guide Tool
 
 const SIZE_CHART = [
   {
