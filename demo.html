@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thrift Size Guide - Demo</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        background: #f8f9fa;
+      }
+      .demo-header {
+        text-align: center;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+      .demo-links {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+      }
+      .demo-link {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        text-decoration: none;
+        color: #1f2937;
+        text-align: center;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s ease;
+      }
+      .demo-link:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+      }
+      .demo-link h3 {
+        margin: 0 0 10px 0;
+        color: #d2b48c;
+      }
+      .demo-link p {
+        margin: 0;
+        color: #6b7280;
+        font-size: 14px;
+      }
+      .features {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+      .features h2 {
+        color: #1f2937;
+        margin-top: 0;
+      }
+      .features ul {
+        color: #4b5563;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="demo-header">
+      <h1>🎯 Thrift Size Guide Tool</h1>
+      <p>
+        A fully functional, interactive shirt sizing tool built with vanilla
+        JavaScript and Tailwind CSS
+      </p>
+    </div>
+
+    <div class="features">
+      <h2>✨ Key Features</h2>
+      <ul>
+        <li>
+          <strong>Interactive Form:</strong> Input chest, length, and sleeve
+          measurements
+        </li>
+        <li>
+          <strong>Smart Algorithm:</strong> Finds your closest size match
+          automatically
+        </li>
+        <li>
+          <strong>Visual Diagram:</strong> Interactive SVG shirt with
+          measurement markers
+        </li>
+        <li>
+          <strong>Unit Conversion:</strong> Support for inches and centimeters
+        </li>
+        <li>
+          <strong>Responsive Design:</strong> Works perfectly on all devices
+        </li>
+        <li>
+          <strong>Local Storage:</strong> Saves your measurements automatically
+        </li>
+        <li><strong>PDF Download:</strong> Generate printable size guides</li>
+      </ul>
+    </div>
+
+    <div class="demo-links">
+      <a href="index.html" class="demo-link">
+        <h3>🚀 Launch Tool</h3>
+        <p>Open the full Thrift Size Guide Tool</p>
+      </a>
+
+      <a
+        href="https://github.com/Dipokroy-design/thrift-size-tool"
+        class="demo-link"
+      >
+        <h3>📁 View Source</h3>
+        <p>Check out the GitHub repository</p>
+      </a>
+
+      <a href="README.md" class="demo-link">
+        <h3>📖 Documentation</h3>
+        <p>Read the complete project guide</p>
+      </a>
+
+      <a href="#" onclick="testDemo()" class="demo-link">
+        <h3>🧪 Test Demo</h3>
+        <p>Try sample measurements</p>
+      </a>
+    </div>
+
+    <div class="demo-header">
+      <h3>🎯 How to Use</h3>
+      <ol style="text-align: left; max-width: 500px; margin: 0 auto">
+        <li>Click "Launch Tool" to open the main application</li>
+        <li>Enter your chest width, shirt length, and sleeve length</li>
+        <li>Choose your preferred units (inches or centimeters)</li>
+        <li>Click "Calculate Size" to get your recommendation</li>
+        <li>View the interactive diagram for measurement guidance</li>
+        <li>Download your personalized size guide</li>
+      </ol>
+    </div>
+
+    <script>
+      function testDemo() {
+        // Simulate opening the main tool with sample data
+        alert(
+          "Opening Thrift Size Guide Tool...\n\nTry these sample measurements:\n• Chest: 40 inches\n• Length: 29 inches\n• Sleeve: 26 inches\n\nThis should recommend a Large (L) size!"
+        );
+
+        // Open the main tool
+        setTimeout(() => {
+          window.open("index.html", "_blank");
+        }, 1000);
+      }
+
+      // Add some interactive elements
+      document.addEventListener("DOMContentLoaded", () => {
+        console.log("🎯 Thrift Size Guide Demo loaded!");
+        console.log('💡 Click "Launch Tool" to try the full application');
+      });
+    </script>
+  </body>
+</html>
